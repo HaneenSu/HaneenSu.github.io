@@ -1,0 +1,257 @@
+# Publications, newest first. To add a paper, copy an entry and edit it.
+# type: journal | conference | preprint
+# Write your own name as "H. Alsuradi" so it is shown in bold.
+
+- title: "Concurrent motor imagery of natural and supernumerary robotic thumbs strengthens kinesthetic sensorimotor networks"
+  authors: "H. Alsuradi, J. Hong, G. Korres, R. Volcic, H. Salam, F. Khorrami, M. Eid"
+  venue: "Communications Engineering"
+  details: "5, 208"
+  year: 2026
+  type: journal
+  doi: "10.1038/s44172-026-00750-0"
+  code: "https://github.com/HaneenSu/concurrent-mi"
+
+- title: "Continuous sliding pressure feedback enhances supernumerary robotic thumb proprioception over discrete vibrotactile feedback: behavioral and EEG evidence"
+  authors: "H. Alsuradi, G. Korres, P. Ko, J. Hong, M. Eid"
+  venue: "Journal of Neural Engineering"
+  details: "23(5), 056027"
+  year: 2026
+  type: journal
+  doi: "10.1088/1741-2552/aea36f"
+  code: "https://github.com/HaneenSu/supernumerary_thumb_feedback_eeg"
+
+- title: "Haptic feedback promotes focal sensorimotor engagement during VR-based finger motor imagery training: an EEG study"
+  authors: "J. J. Hong, H. Alsuradi, D. Melcher, M. Eid"
+  venue: "Research Square (preprint)"
+  year: 2026
+  type: preprint
+  doi: "10.21203/rs.3.rs-11680217/v1"
+
+- title: "Evaluating haptic experience using EEG and deep learning across multiple modalities: linking stimulus and self-reports"
+  authors: "H. Alsuradi, Y. Atinafu, M. Eid"
+  venue: "Frontiers in Neuroscience"
+  details: "20, 1666558"
+  year: 2026
+  type: journal
+  doi: "10.3389/fnins.2026.1666558"
+
+- title: "Multimodal approach to writer identification from Arabic handwriting"
+  authors: "M. Eid, V. Babushkin, H. Alsuradi, M. O. Al-Khalil"
+  venue: "SSRN (preprint)"
+  year: 2026
+  type: preprint
+  doi: "10.2139/ssrn.6182795"
+
+- title: "Evaluating aesthetics of Arabic handwriting: hand motion-based approach"
+  authors: "V. Babushkin, H. Alsuradi, M. O. Al-Khalil, M. Eid"
+  venue: "ArtsIT 2024, Lecture Notes of the Institute for Computer Sciences, Social Informatics and Telecommunications Engineering (Springer)"
+  year: 2025
+  type: conference
+  doi: "10.1007/978-3-031-97254-6_7"
+
+- title: "Centroparietal alpha/beta asymmetry in response to urgency elicited by upper body vibration"
+  authors: "W. Park, H. Alsuradi, M. Eid"
+  venue: "IEEE Transactions on Haptics"
+  details: "18(3), 770"
+  year: 2025
+  type: journal
+  doi: "10.1109/TOH.2025.3561889"
+
+- title: "Analyzing handwriting legibility through hand kinematics"
+  authors: "V. Babushkin, H. Alsuradi, M. O. Al-Khalil, M. Eid"
+  venue: "Frontiers in Artificial Intelligence"
+  details: "8, 1426455"
+  year: 2025
+  type: journal
+  doi: "10.3389/frai.2025.1426455"
+
+- title: "BandFocusNet: a lightweight model for motor imagery classification of a supernumerary thumb in virtual reality"
+  authors: "H. Alsuradi, J. Hong, A. Sarmadi, R. Volcic, H. Salam, S. F. Atashzar, F. Khorrami, M. Eid"
+  venue: "IEEE Open Journal of Engineering in Medicine and Biology"
+  details: "6, 305"
+  year: 2025
+  type: journal
+  doi: "10.1109/OJEMB.2025.3537760"
+
+- title: "Neuro-motor controlled wearable augmentations: current research and emerging trends"
+  authors: "H. Alsuradi, J. Hong, H. Mazi, M. Eid"
+  venue: "Frontiers in Neurorobotics"
+  details: "18, 1443010"
+  year: 2024
+  type: journal
+  doi: "10.3389/fnbot.2024.1443010"
+
+- title: "Analyzing Arabic handwriting style through hand kinematics"
+  authors: "V. Babushkin, H. Alsuradi, M. O. Al-Khalil, M. Eid"
+  venue: "Sensors"
+  details: "24(19), 6357"
+  year: 2024
+  type: journal
+  doi: "10.3390/s24196357"
+
+- title: "Neural signatures of motor imagery for a supernumerary thumb in VR: an EEG analysis"
+  authors: "H. Alsuradi, J. Hong, A. Sarmadi, R. Volcic, H. Salam, S. F. Atashzar, F. Khorrami, M. Eid"
+  venue: "Scientific Reports"
+  details: "14, 21558"
+  year: 2024
+  type: journal
+  doi: "10.1038/s41598-024-72358-3"
+
+- title: "Evaluation of perceived urgency from single-trial EEG data elicited by upper-body vibration feedback using deep learning"
+  authors: "H. Alsuradi, J. Shen, W. Park, M. Eid"
+  venue: "Scientific Reports"
+  details: "14, 19604"
+  year: 2024
+  type: journal
+  doi: "10.1038/s41598-024-70508-1"
+
+- title: "EEG correlates to perceived urgency elicited by vibration stimulation of the upper body"
+  authors: "W. Park, H. Alsuradi, M. Eid"
+  venue: "Scientific Reports"
+  details: "14, 14267"
+  year: 2024
+  type: journal
+  doi: "10.1038/s41598-024-65289-6"
+
+- title: "Individual-finger motor imagery classification: a data-driven approach with Shapley-informed augmentation"
+  authors: "H. Alsuradi, A. Khattak, A. Fakhry, M. Eid"
+  venue: "Journal of Neural Engineering"
+  details: "21(2), 026013"
+  year: 2024
+  type: journal
+  doi: "10.1088/1741-2552/ad33b3"
+
+- title: "An ensemble deep-learning approach for single-trial EEG classification of vibration intensity"
+  authors: "H. Alsuradi, W. Park, M. Eid"
+  venue: "Journal of Neural Engineering"
+  details: "20(5), 056027"
+  year: 2023
+  type: journal
+  doi: "10.1088/1741-2552/acfbf9"
+
+- title: "Assessing handwriting task difficulty levels through kinematic features: a deep-learning approach"
+  authors: "V. Babushkin, H. Alsuradi, M. H. Jamil, M. O. Al-Khalil, M. Eid"
+  venue: "Frontiers in Robotics and AI"
+  details: "10, 1193388"
+  year: 2023
+  type: journal
+  doi: "10.3389/frobt.2023.1193388"
+
+- title: "EEG-based machine learning models to evaluate haptic delay: should we label data based on self-reporting or physical stimulation?"
+  authors: "H. Alsuradi, M. Eid"
+  venue: "IEEE Transactions on Haptics"
+  details: "16(4), 524–529"
+  year: 2023
+  type: journal
+  doi: "10.1109/TOH.2023.3270666"
+
+- title: "Assessment of EEG-based functional connectivity in response to haptic delay"
+  authors: "H. Alsuradi, W. Park, M. Eid"
+  venue: "Frontiers in Neuroscience"
+  year: 2022
+  type: journal
+  doi: "10.3389/fnins.2022.961101"
+
+- title: "An ensemble deep learning approach to evaluate haptic delay from a single trial EEG data"
+  authors: "H. Alsuradi, M. Eid"
+  venue: "Frontiers in Robotics and AI"
+  year: 2022
+  type: journal
+  doi: "10.3389/frobt.2022.1013043"
+
+- title: "Midfrontal theta power encodes the value of haptic delay"
+  authors: "H. Alsuradi, W. Park, M. Eid"
+  venue: "Scientific Reports"
+  year: 2022
+  type: journal
+  doi: "10.1038/s41598-022-12911-0"
+
+- title: "Midfrontal theta oscillation encodes haptic delay"
+  authors: "H. Alsuradi, W. Park, M. Eid"
+  venue: "Scientific Reports"
+  year: 2021
+  type: journal
+  doi: "10.1038/s41598-021-95631-1"
+
+- title: "FaceGuard: a wearable system to avoid face touching"
+  authors: "A. Michelin, G. Korres, S. Ba'ara, H. Assadi, H. Alsuradi, R. Sayegh, A. Argyros, M. Eid"
+  venue: "Frontiers in Robotics and AI"
+  year: 2021
+  type: journal
+  doi: "10.3389/frobt.2021.612392"
+
+- title: "Trial-based classification of haptic tasks based on EEG data"
+  authors: "H. Alsuradi, M. Eid"
+  venue: "IEEE World Haptics Conference (WHC)"
+  year: 2021
+  type: conference
+  url: "https://ieeexplore.ieee.org/document/9517230"
+
+- title: "EEG-based classification of the intensity of emotional responses"
+  authors: "V. Babushkin, W. Park, M. Jamil, H. Alsuradi, M. Eid"
+  venue: "10th International IEEE/EMBS Conference on Neural Engineering (NER)"
+  year: 2021
+  type: conference
+  url: "https://ieeexplore.ieee.org/document/9441371"
+
+- title: "EEG-based neurohaptics research: a literature review"
+  authors: "H. Alsuradi, W. Park, M. Eid"
+  venue: "IEEE Access"
+  year: 2020
+  type: journal
+  url: "https://ieeexplore.ieee.org/document/9031313"
+
+- title: "Explainable classification of EEG data for an active touch task using Shapley values"
+  authors: "H. Alsuradi, W. Park, M. Eid"
+  venue: "International Conference on Human-Computer Interaction (HCII)"
+  year: 2020
+  type: conference
+  url: "https://link.springer.com/chapter/10.1007/978-3-030-60117-1_30"
+
+- title: "Detection of tactile feedback on touch-screen devices using EEG data"
+  authors: "H. Alsuradi, C. Pawar, W. Park, M. Eid"
+  venue: "IEEE Haptics Symposium (HAPTICS)"
+  year: 2020
+  type: conference
+  url: "https://ieeexplore.ieee.org/document/9086297"
+
+- title: "Screen printed passives and interconnects on medical hydrocolloid dressing for wearable sensors"
+  authors: "H. Alsuradi, J. Yoo"
+  venue: "Scientific Reports"
+  year: 2019
+  type: journal
+  doi: "10.1038/s41598-019-53033-4"
+
+- title: "A 1.1-mW ground effect-resilient body-coupled communication transceiver with pseudo OFDM for head and body area network"
+  authors: "W. Saadeh, M. A. B. Altaf, H. Alsuradi, J. Yoo"
+  venue: "IEEE Journal of Solid-State Circuits"
+  year: 2017
+  type: journal
+  url: "https://ieeexplore.ieee.org/document/7971921"
+
+- title: "Design and modeling of an inductive coupling wireless power transfer using printed spirals on medical hydrocolloid dressings"
+  authors: "H. Alsuradi, J. Yoo"
+  venue: "IEEE International Symposium on Circuits and Systems (ISCAS)"
+  year: 2017
+  type: conference
+  url: "https://ieeexplore.ieee.org/document/8050942"
+
+- title: "A 1.1 mW hybrid OFDM ground effect-resilient body coupled communication transceiver for head and body area network"
+  authors: "W. Saadeh, H. Alsuradi, M. Altaf, J. Yoo"
+  venue: "IEEE Asian Solid-State Circuits Conference (A-SSCC)"
+  year: 2016
+  type: conference
+  url: "https://ieeexplore.ieee.org/document/7844170"
+
+- title: "The collinear resonance ionization spectroscopy (CRIS) experimental setup at CERN-ISOLDE"
+  authors: "T. E. Cocolios, H. Alsuradi, et al."
+  venue: "Nuclear Instruments and Methods in Physics Research Section B"
+  year: 2013
+  type: journal
+  url: "https://www.sciencedirect.com/science/article/pii/S0168583X13007088"
+
+- title: "Advanced X-ray analysis of balloons pigments and the correlation with chemical composition"
+  authors: "H. Alsuradi, et al."
+  venue: "Journal of Young Investigators"
+  year: 2013
+  type: journal

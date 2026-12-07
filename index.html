@@ -1,0 +1,140 @@
+---
+layout: default
+---
+{%- assign a = site.author -%}
+{%- assign cv_file = site.static_files | where: "path", a.cv | first -%}
+
+<section class="hero container">
+  <div class="hero-text">
+    <p class="kicker">{{ a.job }} &middot; {{ a.institution }}</p>
+    <h1>{{ a.name }}</h1>
+    <p class="pitch">I study how the brain processes touch and controls augmented bodies, using EEG, fMRI and machine learning for neural signals.</p>
+    <ul class="chips" aria-label="Research areas">
+      <li>Neurohaptics</li>
+      <li>Brain-computer interfaces</li>
+      <li>Human augmentation</li>
+      <li>Machine learning for neural signals</li>
+    </ul>
+    <div class="links">
+      {%- if cv_file %}<a class="btn" href="{{ a.cv | relative_url }}" target="_blank" rel="noopener">CV</a>{% endif %}
+      <a class="btn" href="{{ a.scholar }}" target="_blank" rel="noopener">Google Scholar</a>
+      <a class="btn" href="{{ a.orcid }}" target="_blank" rel="noopener">ORCID</a>
+      <a class="btn" href="{{ a.github }}" target="_blank" rel="noopener">GitHub</a>
+      <a class="btn" href="{{ a.linkedin }}" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn btn-primary" href="mailto:{{ a.email }}">Email</a>
+    </div>
+  </div>
+  <figure class="hero-photo">
+    <img src="{{ site.logo | relative_url }}" alt="Portrait of {{ a.name }}" width="680" height="908">
+  </figure>
+</section>
+
+<section id="about" class="section container">
+  <h2 class="section-title"><span>About</span></h2>
+  <div class="prose">
+    <p>I am an Associate Research Scientist at the <a href="{{ a.center_url }}" target="_blank" rel="noopener">Center for Artificial Intelligence and Robotics (CAIR)</a>, NYU Abu Dhabi, led by <a href="https://nyuad.nyu.edu/en/academics/divisions/engineering/faculty/anthony-tzes.html" target="_blank" rel="noopener">Prof. Anthony Tzes</a>, <a href="https://engineering.nyu.edu/faculty/farshad-khorrami" target="_blank" rel="noopener">Prof. Farshad Khorrami</a> and <a href="https://engineering.nyu.edu/faculty/yann-lecun" target="_blank" rel="noopener">Prof. Yann LeCun</a>. My research spans neurohaptics, brain-computer interfaces, human augmentation and machine learning for neural signals. I study how the brain processes touch and controls augmented bodies, using both EEG and fMRI.</p>
+    <p>Recent work looks at motor imagery and sensory feedback for supernumerary robotic fingers, and at decoding the haptic experience from single-trial EEG with deep learning.</p>
+    <p>Before my current role, I was a Post-Doctoral Associate at CAIR (2022 to 2026). I received my PhD in Electrical Engineering from <a href="https://engineering.nyu.edu/" target="_blank" rel="noopener">NYU Tandon School of Engineering</a> in 2022, where I worked with <a href="https://engineering.nyu.edu/faculty/mohamad-eid" target="_blank" rel="noopener">Prof. Mohamad Eid</a> in the <a href="https://wp.nyu.edu/aimlab/" target="_blank" rel="noopener">Applied Interactive Multimedia (AIM) Lab</a> on a machine-learning framework for understanding the haptic experience from EEG. My PhD was supported by the NYUAD <a href="https://nyuad.nyu.edu/en/admissions/graduate/global-phd-student-fellowships-in-engineering.html" target="_blank" rel="noopener">Global PhD Student Fellowship in Engineering</a>.</p>
+    <p>I hold an MSc in Microsystems Engineering from Masdar Institute (now <a href="https://www.ku.ac.ae/" target="_blank" rel="noopener">Khalifa University</a>) and a BSc in Electrical and Electronics Engineering from the University of Sharjah.</p>
+  </div>
+</section>
+
+<section id="news" class="section container">
+  <h2 class="section-title"><span>News</span></h2>
+  <div class="news-grid">
+    {%- for n in site.data.news limit: 6 %}
+    {% include news-item.html item=n %}
+    {%- endfor %}
+  </div>
+  {%- if site.data.news.size > 6 %}
+  <details class="older">
+    <summary>Older news</summary>
+    <div class="news-grid">
+      {%- for n in site.data.news offset: 6 %}
+      {% include news-item.html item=n %}
+      {%- endfor %}
+    </div>
+  </details>
+  {%- endif %}
+</section>
+
+<section id="research" class="section container">
+  <h2 class="section-title"><span>Research</span></h2>
+  <div class="themes">
+    <article class="theme">
+      <h3>Neurohaptics</h3>
+      <p>How the brain encodes touch and haptic feedback, measured with EEG and fMRI and decoded from single trials with deep learning.</p>
+    </article>
+    <article class="theme">
+      <h3>Brain-computer interfaces</h3>
+      <p>Motor imagery decoding down to individual natural and robotic fingers, with lightweight and explainable models.</p>
+    </article>
+    <article class="theme">
+      <h3>Human augmentation</h3>
+      <p>Control and sensory feedback for supernumerary robotic limbs, and how the brain adapts to an extra thumb.</p>
+    </article>
+  </div>
+</section>
+
+<section id="publications" class="section container">
+  <h2 class="section-title"><span>Publications</span></h2>
+  {%- assign pubs = site.data.publications -%}
+  {%- assign n_journal = pubs | where: "type", "journal" | size -%}
+  {%- assign n_conf = pubs | where: "type", "conference" | size -%}
+  {%- assign n_pre = pubs | where: "type", "preprint" | size %}
+  <div class="pub-toolbar">
+    <div class="filters" role="group" aria-label="Filter publications">
+      <button type="button" class="filter is-active" data-filter="all" aria-pressed="true">All <span>{{ pubs.size }}</span></button>
+      <button type="button" class="filter" data-filter="journal" aria-pressed="false">Journal <span>{{ n_journal }}</span></button>
+      <button type="button" class="filter" data-filter="conference" aria-pressed="false">Conference <span>{{ n_conf }}</span></button>
+      <button type="button" class="filter" data-filter="preprint" aria-pressed="false">Preprint <span>{{ n_pre }}</span></button>
+    </div>
+    <a class="muted-link" href="{{ a.scholar }}" target="_blank" rel="noopener">Full list on Google Scholar &rarr;</a>
+  </div>
+
+  {%- assign by_year = pubs | group_by: "year" %}
+  {%- for g in by_year %}
+  <div class="pub-year" data-year="{{ g.name }}">
+    <h3 class="year">{{ g.name }}</h3>
+    <ol class="pubs">
+      {%- for p in g.items %}
+      {%- if p.doi %}{% assign link = "https://doi.org/" | append: p.doi %}{% else %}{% assign link = p.url %}{% endif %}
+      <li class="pub" data-type="{{ p.type }}">
+        <span class="badge badge-{{ p.type }}">{{ p.type | capitalize }}</span>
+        <p class="pub-title">{% if link %}<a href="{{ link }}" target="_blank" rel="noopener">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}</p>
+        <p class="pub-authors">{{ p.authors | replace: "H. Alsuradi", "<strong>H. Alsuradi</strong>" }}</p>
+        <p class="pub-venue"><em>{{ p.venue }}</em>{% if p.details %}, {{ p.details }}{% endif %}, {{ p.year }}</p>
+        <div class="pub-actions">
+          {%- if link %}<a class="pill" href="{{ link }}" target="_blank" rel="noopener">Paper</a>{% endif %}
+          {%- if p.code %}<a class="pill pill-code" href="{{ p.code }}" target="_blank" rel="noopener">Code</a>{% endif %}
+          <button type="button" class="pill bib-toggle" aria-expanded="false">BibTeX</button>
+        </div>
+        {%- assign first_author = p.authors | split: ", " | first | split: " " | last | downcase | replace: "'", "" -%}
+        {%- assign first_word = p.title | split: " " | first | downcase | remove: ":" | remove: "," | remove: "-" -%}
+        {%- assign bib_authors = p.authors | replace: ", et al.", ", others" | replace: ", ", " and " -%}
+        {%- if p.type == "journal" %}{% assign entry = "article" %}{% assign venue_key = "journal" %}
+        {%- elsif p.type == "conference" %}{% assign entry = "inproceedings" %}{% assign venue_key = "booktitle" %}
+        {%- else %}{% assign entry = "misc" %}{% assign venue_key = "howpublished" %}{% endif %}
+        <pre class="bibtex" hidden>@{{ entry }}{ {{- first_author }}{{ p.year }}{{ first_word }},
+  title = { {{- p.title -}} },
+  author = { {{- bib_authors -}} },
+  {{ venue_key }} = { {{- p.venue -}} },
+  year = { {{- p.year -}} }{% if p.doi %},
+  doi = { {{- p.doi -}} }{% elsif p.url %},
+  url = { {{- p.url -}} }{% endif %}
+}</pre>
+      </li>
+      {%- endfor %}
+    </ol>
+  </div>
+  {%- endfor %}
+</section>
+
+<section id="contact" class="section container">
+  <h2 class="section-title"><span>Contact</span></h2>
+  <div class="contact">
+    <p>I'm happy to talk about research collaborations, students and speaking invitations.</p>
+    <p class="contact-line"><a href="mailto:{{ a.email }}">{{ a.email }}</a></p>
+    <p class="muted">{{ a.center }}, {{ a.institution }}, Abu Dhabi, United Arab Emirates</p>
+  </div>
+</section>

@@ -1,9 +1,28 @@
-title: Haneen Alsuradi # your name (or website title) here
-logo: "/images/Haneen-Portrait.png?raw=true" # your photo (or logo) here
-description: > # your text below (remove <br> elements if you don't need line breaks)
-  Post-Doctoral Associate at NYUAD
+title: Haneen Alsuradi
+description: >-
+  Associate Research Scientist at the Center for Artificial Intelligence and
+  Robotics, NYU Abu Dhabi. Neurohaptics, brain-computer interfaces, human
+  augmentation and machine learning for neural signals.
+url: "https://haneensu.github.io"
+lang: en
+tagline: Associate Research Scientist, NYU Abu Dhabi
+logo: /images/haneen-portrait.jpg
 
-theme: jekyll-theme-minimal
-google_analytics: UA-000000-0 # your Google Analytics tracking ID here
-github:
-  is_project_page: false
+author:
+  name: Haneen Alsuradi
+  job: Associate Research Scientist
+  center: Center for Artificial Intelligence and Robotics (CAIR)
+  center_url: https://nyuad.nyu.edu/en/research/faculty-labs-and-projects/center-for-artificial-intelligence-and-robotics.html
+  institution: NYU Abu Dhabi
+  email: haneen@nyu.edu
+  cv: /cv/Haneen_Alsuradi_CV.pdf
+  scholar: https://scholar.google.com/citations?user=vqt4vMoAAAAJ
+  orcid: https://orcid.org/0000-0001-7396-444X
+  github: https://github.com/HaneenSu
+  linkedin: https://www.linkedin.com/in/haneen-alsuradi-7a2335a4/
+
+plugins:
+  - jekyll-seo-tag
+
+exclude:
+  - README.md

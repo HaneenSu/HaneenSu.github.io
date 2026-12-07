@@ -1,0 +1,60 @@
+# News, newest first. The first 6 are shown; the rest sit under "Older news".
+# tag: Paper | Role | Milestone | Talk | Award
+
+- date: "Sep 2026"
+  tag: Paper
+  title: "Journal of Neural Engineering paper on sensory feedback for a supernumerary robotic thumb"
+  links:
+    - { label: Paper, url: "https://doi.org/10.1088/1741-2552/aea36f" }
+    - { label: Code, url: "https://github.com/HaneenSu/supernumerary_thumb_feedback_eeg" }
+
+- date: "Sep 2026"
+  tag: Role
+  title: "Started as Associate Research Scientist at CAIR, NYU Abu Dhabi"
+
+- date: "Aug 2026"
+  tag: Paper
+  title: "Communications Engineering paper on concurrent motor imagery of natural and robotic thumbs"
+  links:
+    - { label: Paper, url: "https://doi.org/10.1038/s44172-026-00750-0" }
+    - { label: Code, url: "https://github.com/HaneenSu/concurrent-mi" }
+
+- date: "Jan 2026"
+  tag: Paper
+  title: "Frontiers in Neuroscience paper on evaluating haptic experience with EEG and deep learning"
+  links:
+    - { label: Paper, url: "https://doi.org/10.3389/fnins.2026.1666558" }
+
+- date: "2025"
+  tag: Paper
+  title: "BandFocusNet, a lightweight motor imagery model for a supernumerary thumb, in IEEE OJEMB"
+  links:
+    - { label: Paper, url: "https://doi.org/10.1109/OJEMB.2025.3537760" }
+
+- date: "Oct 2024"
+  tag: Paper
+  title: "Frontiers in Neurorobotics review: Neuro-motor controlled wearable augmentations"
+  links:
+    - { label: Paper, url: "https://doi.org/10.3389/fnbot.2024.1443010" }
+
+- date: "Sep 2024"
+  tag: Paper
+  title: "Scientific Reports paper: Neural signatures of motor imagery for a supernumerary thumb in VR"
+  links:
+    - { label: Paper, url: "https://doi.org/10.1038/s41598-024-72358-3" }
+
+- date: "Mar 2024"
+  tag: Paper
+  title: "Journal of Neural Engineering paper on individual-finger motor imagery classification"
+  links:
+    - { label: Paper, url: "https://doi.org/10.1088/1741-2552/ad33b3" }
+
+- date: "Oct 2022"
+  tag: Role
+  title: "Joined CAIR at NYU Abu Dhabi as a Post-Doctoral Associate"
+
+- date: "Sep 2022"
+  tag: Milestone
+  title: "Defended my PhD thesis at NYU Tandon: A machine-learning-based neurocognitive framework to evaluate the experience of haptic delay"
+  links:
+    - { label: Story, url: "https://aimlab-haptics.com/news/successful-phd-defense-haneen-alsuradi" }

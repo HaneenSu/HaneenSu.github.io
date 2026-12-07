@@ -1,0 +1,9 @@
+<article class="news-card">
+  <div class="news-meta"><time>{{ include.item.date }}</time><span class="tag tag-{{ include.item.tag | downcase }}">{{ include.item.tag }}</span></div>
+  <p class="news-title">{{ include.item.title }}</p>
+  {%- if include.item.links %}
+  <div class="news-links">
+    {%- for l in include.item.links %}<a class="pill" href="{{ l.url }}" target="_blank" rel="noopener">{{ l.label }}</a>{% endfor %}
+  </div>
+  {%- endif %}
+</article>
